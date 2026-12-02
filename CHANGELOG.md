@@ -1,3 +1,10 @@
+## [1.0.142](https://github.com/Manas1820/fakeout/compare/v1.0.141...v1.0.142) (2026-12-02)
+
+
+### Bug Fixes
+
+* update disposable email domains ([a35e775](https://github.com/Manas1820/fakeout/commit/a35e7755c306b305b08e90063ef13041e6b54374))
+
 ## [1.0.141](https://github.com/Manas1820/fakeout/compare/v1.0.140...v1.0.141) (2026-12-01)
 
 
