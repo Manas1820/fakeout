@@ -4975,7 +4975,6 @@ export const DISPOSABLE_DOMAINS: ReadonlySet<string> = new Set<string>([
   "hdiscord.xyz",
   "hdkjdkaminidata.cfd",
   "headerprism.me",
-  "headstrong.de",
   "healingheartmission.org",
   "healthforwomen.info",
   "healxo.org",
